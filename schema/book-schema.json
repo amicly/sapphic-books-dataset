@@ -1,0 +1,118 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "type": "array",
+ "items": {
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+   "id",
+   "title",
+   "author",
+   "primary_genre",
+   "lrr_review_url",
+   "last_verified"
+  ],
+  "properties": {
+   "id": {
+    "type": "string",
+    "description": "Stable ID (SBD-nnnn, the row number in the LRR 100-book checklist; gaps are books not yet verified)"
+   },
+   "title": {
+    "type": "string",
+    "description": "Book title"
+   },
+   "author": {
+    "type": "string",
+    "description": "Author name as published"
+   },
+   "series_status": {
+    "type": "string",
+    "description": "series or standalone"
+   },
+   "series_note": {
+    "type": "string",
+    "description": "LRR review note on the series"
+   },
+   "series_number": {
+    "type": "string",
+    "description": "Number in series, when stated"
+   },
+   "publication_year": {
+    "type": "string",
+    "description": "Year of first publication; read year_status before citing"
+   },
+   "year_status": {
+    "type": "string",
+    "description": "How the year was checked"
+   },
+   "isbn": {
+    "type": "string",
+    "description": "Not yet collected"
+   },
+   "primary_genre": {
+    "type": "string",
+    "description": "LRR classification"
+   },
+   "secondary_genre": {
+    "type": "string",
+    "description": "LRR classification"
+   },
+   "romance_tropes": {
+    "type": "string",
+    "description": "LRR classification, from the review"
+   },
+   "central_relationship": {
+    "type": "string",
+    "description": "LRR description, from the review"
+   },
+   "setting": {
+    "type": "string",
+    "description": "LRR description"
+   },
+   "heat_level_of_5": {
+    "type": "string",
+    "description": "LRR editorial estimate, 1 to 5"
+   },
+   "reading_mood": {
+    "type": "string",
+    "description": "LRR classification"
+   },
+   "age_category": {
+    "type": "string",
+    "description": "Young adult where the genre says so; blank is unclassified, not adult"
+   },
+   "representation": {
+    "type": "string",
+    "description": "Not yet verified"
+   },
+   "romance_centrality": {
+    "type": "string",
+    "description": "Not yet verified"
+   },
+   "content_notes": {
+    "type": "string",
+    "description": "From the LRR review; not exhaustive"
+   },
+   "book_club_suitability": {
+    "type": "string",
+    "description": "Not yet assessed"
+   },
+   "lrr_review_url": {
+    "type": "string",
+    "description": "LRR review of the book"
+   },
+   "relevant_lrr_guide": {
+    "type": "string",
+    "description": "Not yet mapped"
+   },
+   "classification_source": {
+    "type": "string",
+    "description": "Where the classifications come from"
+   },
+   "last_verified": {
+    "type": "string",
+    "description": "Date the row was last assembled and checked"
+   }
+  }
+ }
+}
