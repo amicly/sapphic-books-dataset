@@ -6,6 +6,7 @@ Maintained by Lesbian Romance Reads. The site's founder, Jossef S., is also an a
 
 ## Files
 
+- [Public Google Sheet](https://docs.google.com/spreadsheets/d/1kJKY0d5VmXls_fVjaZeArBqpNnTX8BK97W1qcq6sB3s/edit) (view only; use File, then Make a copy)
 - `sapphic-books.csv`: open in any spreadsheet app.
 - `sapphic-books.json`: the same rows for code.
 - [Data dictionary](../schema/data-dictionary.md), [methodology](../methodology/classification-methodology.md), [sources](../methodology/source-policy.md), [corrections](../methodology/corrections-policy.md)

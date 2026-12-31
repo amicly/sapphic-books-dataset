@@ -4,7 +4,7 @@ title: "Lesbian Romance Reads sapphic books dataset"
 type: dataset
 authors:
   - name: "Lesbian Romance Reads"
-version: "1.0.0"
+version: "1.0.1"
 date-released: "2026-12-31"
 url: "https://lesbianromancereads.com/"
 repository-code: "https://github.com/amicly/sapphic-books-dataset"
